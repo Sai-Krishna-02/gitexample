@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Call Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Call Agent</h1>
+        <p>Enter a phone number to initiate a call.</p>
+
+        <form id="callForm">
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+91XXXXXXXXXX"
+                required
+            >
+
+            <button type="submit">Start Call</button>
+        </form>
+
+        <p id="status">Status: Ready</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
